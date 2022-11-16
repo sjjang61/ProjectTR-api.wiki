@@ -1,6 +1,6 @@
 protocol struct
 
--- 파티
+
 struct squad
 {
    int heroIdx;
@@ -27,7 +27,6 @@ MatchInfo
 }
 
 
-----------------------
 
 
 sendLogin
@@ -36,7 +35,7 @@ sendLogin
 recvLogin
 < - AccountInfo myAccountInfo;
 
----------------------------
+
 
 sendMatch
 -> string id;
