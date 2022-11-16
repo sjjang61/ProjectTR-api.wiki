@@ -1,5 +1,4 @@
-protocol struct
-
+## 1. User
 
 struct squad
 {
@@ -18,6 +17,7 @@ struct AccountInfo
     list<squad> squad;
 }
 
+## 2. Match
 
 MatchInfo
 {
@@ -27,7 +27,7 @@ MatchInfo
 }
 
 
-
+## Flow
 
 sendLogin
 -> string id 
@@ -38,8 +38,7 @@ recvLogin
 
 
 sendMatch
--> string id;
--> n초 대기 
+-> string id; (wating n seconds)
 
 
 recvMatch
